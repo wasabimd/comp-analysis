@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<!-- saved from url=(0122)file:///C:/Users/jquerio/OneDrive%20-%20Stardock%20Corporation/Desktop/Monthly%20Reports/2025%20Competitor%20Analysis.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 Competitor Analysis - Annual Report</title>
+    <style>
+        :root {
+            --primary: #1a365d;
+            --secondary: #2c5282;
+            --accent: #3182ce;
+            --light: #ebf8ff;
+            --dark: #1a202c;
+            --gray: #718096;
+            --success: #38a169;
+            --warning: #d69e2e;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f7fafc;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 40px 20px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        .executive-summary {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border-left: 4px solid var(--accent);
+        }
+
+        .executive-summary h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .key-events {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .event-card {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 3px solid var(--accent);
+        }
+
+        .event-card h4 {
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+
+        .competitor-section {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+
+        .competitor-header {
+            padding: 25px 30px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .competitor-header h2 {
+            font-size: 1.8em;
+        }
+
+        .paradox-header { background: linear-gradient(135deg, #667eea, #764ba2); }
+        .bethesda-header { background: linear-gradient(135deg, #f093fb, #f5576c); }
+        .firaxis-header { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+        .hooded-header { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+
+        .competitor-content {
+            padding: 30px;
+        }
+
+        .yearly-highlights {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+        .yearly-highlights h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .highlight-list {
+            list-style: none;
+        }
+
+        .highlight-list li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .highlight-list li:before {
+            content: ">";
+            position: absolute;
+            left: 5px;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .monthly-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .month-card {
+            background: #fafafa;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .month-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .month-card h4 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .month-card.highlight {
+            border-color: var(--accent);
+            background: var(--light);
+        }
+
+        .platform-section {
+            margin-top: 25px;
+        }
+
+        .platform-section h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 0.9em;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background: var(--light);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f8f9fa;
+        }
+
+        .activity-item {
+            margin: 5px 0;
+            padding: 3px 0;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.75em;
+            font-weight: 600;
+            margin-right: 5px;
+        }
+
+        .badge-release { background: #c6f6d5; color: #22543d; }
+        .badge-update { background: #bee3f8; color: #2a4365; }
+        .badge-event { background: #feebc8; color: #744210; }
+        .badge-sale { background: #fed7e2; color: #702459; }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--gray);
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8em; }
+            .monthly-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2025 Competitor Analysis</h1>
+            <p>Annual Marketing &amp; Content Report | Paradox - Bethesda - Firaxis - Hooded Horse</p>
+            <p style="margin-top: 10px; opacity: 0.8;">Report Period: April - December 2025</p>
+        </header>
+
+        <section class="executive-summary">
+            <h2>Executive Summary</h2>
+            <p>This report tracks competitor marketing activities, content releases, and community engagement across social media, YouTube, email marketing, and Steam throughout 2025.</p>
+
+            <div class="key-events">
+                <div class="event-card">
+                    <h4>Major Releases</h4>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>Stellaris: Biogenesis (May)</li>
+                        <li>DOOM: The Dark Ages (May)</li>
+                        <li>Oblivion Remaster (Apr)</li>
+                        <li>Civilization VII (Feb)</li>
+                        <li>Europa Universalis V (Nov)</li>
+                        <li>CK3: All Under Heaven (Oct)</li>
+                        <li>Endless Legend 2 EA (Sep)</li>
+                    </ul>
+                </div>
+                <div class="event-card">
+                    <h4>Industry Events</h4>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>QuakeCon 2025 (July)</li>
+                        <li>The Game Awards (Dec 11)</li>
+                        <li>Steam Summer Sale (June)</li>
+                        <li>Steam Autumn Sale (Sep)</li>
+                        <li>Steam Winter Sale (Dec 19)</li>
+                    </ul>
+                </div>
+                <div class="event-card">
+                    <h4>Key Takeaways</h4>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>Paradox: Strong cadence with EU5 launch</li>
+                        <li>Bethesda: DOOM success, Starfield quiet</li>
+                        <li>Firaxis: Civ 7 post-launch support strong</li>
+                        <li>Hooded Horse: Major EL2 multiplayer update</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PARADOX SECTION -->
+        <section class="competitor-section">
+            <div class="competitor-header paradox-header">
+                <h2>Paradox Interactive</h2>
+                <span>Stellaris | Europa Universalis | Crusader Kings</span>
+            </div>
+            <div class="competitor-content">
+                <div class="yearly-highlights">
+                    <h3>2025 Highlights</h3>
+                    <ul class="highlight-list">
+                        <li><span class="badge badge-release">RELEASE</span> Stellaris: Biogenesis DLC - May 2025</li>
+                        <li><span class="badge badge-release">RELEASE</span> Europa Universalis V - November 4, 2025</li>
+                        <li><span class="badge badge-release">RELEASE</span> Crusader Kings III: All Under Heaven - October 28, 2025</li>
+                        <li><span class="badge badge-release">RELEASE</span> Stellaris: Infernals Species Pack - September 2025</li>
+                        <li><span class="badge badge-event">EVENT</span> ModJam 2025 - June/July</li>
+                        <li><span class="badge badge-update">UPDATE</span> Stellaris 4.0 Update with Biogenesis</li>
+                        <li><span class="badge badge-update">UPDATE</span> Stellaris 4.3 "Cetus" Open Beta - December</li>
+                    </ul>
+                </div>
+
+                <h3>Monthly Activity Timeline</h3>
+                <div class="monthly-grid">
+                    <div class="month-card">
+                        <h4>April</h4>
+                        <p><strong>Facebook/Twitter:</strong> Weekly Dev Journals (Thu @ 7am EST), Biogenesis Video Blogs (Sat @ 11am EST)</p>
+                        <p><strong>YouTube:</strong> Biogen Trailer (Apr 10), Influencer Video (Apr 23)</p>
+                        <p><strong>TikTok:</strong> First CK post in a year - cellist playing soundtrack</p>
+                        <p><strong>Mailers:</strong> Classics Sale (Apr 22)</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>May</h4>
+                        <p><strong>Facebook:</strong> 4.0 Update Tutorial video, Weekly Dev Journals</p>
+                        <p><strong>YouTube:</strong> Biogen Release Trailer (May 5), Tutorial Video</p>
+                        <p><strong>Steam:</strong> Updated all banners "Biogenesis Out Now"</p>
+                        <p><strong>Mailers:</strong> Game Announcement Teaser (May 2), Publisher Sale (May 10)</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>June</h4>
+                        <p><strong>Facebook:</strong> ModJam2025 Announcement (Jun 15), Summer Sale Post (Jun 26)</p>
+                        <p><strong>YouTube:</strong> Biogenesis Video Blogs continue</p>
+                        <p><strong>Mailers:</strong> Summer Sale (Jun 26)</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>July</h4>
+                        <p><strong>Facebook:</strong> ModJam2025 Showcase (Jul 17, 24)</p>
+                        <p><strong>YouTube:</strong> ModJam2025 Videos</p>
+                        <p><strong>Steam:</strong> ModJam Showcase (Jul 17, 24, 31)</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>August</h4>
+                        <p><strong>Facebook:</strong> Start Date Video (Aug 14), Preorder Trailer (Aug 19), Road Map (Aug 25), Story Series #1 (Aug 26)</p>
+                        <p><strong>YouTube:</strong> Same content as Facebook</p>
+                        <p><strong>Mailers:</strong> Preorder Mailer (Aug 19), Surviving Mars Relaunch (Aug 20)</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>September</h4>
+                        <p><strong>Facebook:</strong> Stellaris DLC Ann Video (Sep 2), EA Creator Streams (Sep 21), <span class="badge badge-release">DLC Release Sep 22</span></p>
+                        <p><strong>YouTube:</strong> Dev Videos (Sep 6, 13, 20), Release Trailer (Sep 22)</p>
+                        <p><strong>Mailers:</strong> Vampire Masquerade (Sep 17), Autumn Sale (Sep 29)</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>October</h4>
+                        <p><strong>Facebook:</strong> Stellaris Console Edition (Oct 17), DLC Ann (Oct 23)</p>
+                        <p><strong>YouTube:</strong> Bloodlines 2 Release Trailer, <span class="badge badge-release">CK3 DLC Release</span></p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>November</h4>
+                        <p><strong>Facebook:</strong> Merch Ann (Nov 3), <span class="badge badge-release">EU5 Release Nov 4</span>, Merch Giveaway (Nov 7)</p>
+                        <p><strong>YouTube:</strong> Stellaris Infernals Dev Highlights, EU5 Trailer, EU5 Guide Videos</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>December</h4>
+                        <p><strong>EU5 Patches:</strong> 1.0.8 (Dec 2), 1.0.9 (Dec 4), 1.0.10 (Dec 17)</p>
+                        <p><strong>Stellaris:</strong> Dev Diary #408 - 2025 in Review, 4.3 "Cetus" Open Beta (Dec 19)</p>
+                        <p><strong>Forums:</strong> Tinto Talks #90 (Dec 3)</p>
+                        <p><strong>Steam:</strong> Winter Sale participation (Dec 19)</p>
+                    </div>
+                </div>
+
+                <div class="platform-section">
+                    <h3>Platform Consistency Notes</h3>
+                    <table>
+                        <tbody><tr>
+                            <th>Platform</th>
+                            <th>Posting Pattern</th>
+                            <th>Content Strategy</th>
+                        </tr>
+                        <tr>
+                            <td>Facebook</td>
+                            <td>Weekly Dev Journals (Thursdays @ 7am EST)</td>
+                            <td>Primary announcement channel, video blog series</td>
+                        </tr>
+                        <tr>
+                            <td>Twitter/X</td>
+                            <td>Mirrors Facebook content</td>
+                            <td>Same content as FB, quick updates</td>
+                        </tr>
+                        <tr>
+                            <td>Instagram</td>
+                            <td>Screenshot Fridays (from Reddit submissions)</td>
+                            <td>Community screenshots, mirrors FB later in year</td>
+                        </tr>
+                        <tr>
+                            <td>YouTube</td>
+                            <td>Video Blogs (Saturdays @ 11am EST)</td>
+                            <td>Trailers, dev diaries, tutorial videos</td>
+                        </tr>
+                        <tr>
+                            <td>Reddit</td>
+                            <td>Weekly Help Threads (Wednesdays)</td>
+                            <td>Community support, feedback collection</td>
+                        </tr>
+                    </tbody></table>
+                </div>
+            </div>
+        </section>
+
+        <!-- BETHESDA SECTION -->
+        <section class="competitor-section">
+            <div class="competitor-header bethesda-header">
+                <h2>Bethesda</h2>
+                <span>Elder Scrolls | Fallout | DOOM | Starfield</span>
+            </div>
+            <div class="competitor-content">
+                <div class="yearly-highlights">
+                    <h3>2025 Highlights</h3>
+                    <ul class="highlight-list">
+                        <li><span class="badge badge-release">RELEASE</span> The Elder Scrolls IV: Oblivion Remaster - April 22, 2025</li>
+                        <li><span class="badge badge-release">RELEASE</span> DOOM: The Dark Ages - May 15, 2025</li>
+                        <li><span class="badge badge-release">RELEASE</span> Indiana Jones DLC - September 4, 2025</li>
+                        <li><span class="badge badge-event">EVENT</span> QuakeCon 2025 - July</li>
+                        <li><span class="badge badge-event">EVENT</span> The Game Awards - DOOM won Innovation in Accessibility</li>
+                        <li><span class="badge badge-event">EVENT</span> Fallout 4 Anniversary Edition announced - October</li>
+                        <li><span class="badge badge-update">UPDATE</span> Starfield - Only 2 patches all year (May, July) - Fan disappointment</li>
+                    </ul>
+                </div>
+
+                <h3>Monthly Activity Timeline</h3>
+                <div class="monthly-grid">
+                    <div class="month-card highlight">
+                        <h4>April</h4>
+                        <p><strong>Facebook:</strong> ES4 Remaster Teaser (Apr 21), <span class="badge badge-release">Reveal &amp; Release Apr 22</span>, Content Creator Program, Spell Highlights</p>
+                        <p><strong>YouTube:</strong> Livestream (Apr 22)</p>
+                        <p><strong>Reddit:</strong> Remaster Master Thread (Apr 22)</p>
+                        <p><strong>Steam:</strong> Pre-recorded livestream on repeat</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>May</h4>
+                        <p><strong>Facebook:</strong> DOOM Release Review Image (May 14), <span class="badge badge-release">DOOM Release May 15</span></p>
+                        <p><strong>YouTube:</strong> DOOM Launch Trailer (May 9), Soundtrack (May 14), Accolade Trailer (May 15)</p>
+                        <p><strong>Reddit:</strong> TES 6 Speculation Megathread</p>
+                        <p><strong>Steam:</strong> DOOM FAQ (May 12)</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>June</h4>
+                        <p><strong>Facebook:</strong> IJ DLC Announcement (Jun 8), DLC Trailer (Jun 11), Summer Sales</p>
+                        <p><strong>YouTube:</strong> IJ DLC Trailer, Fallout Gone Fission, ESO Character video</p>
+                        <p><strong>Steam:</strong> Summer Sale Event</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>July</h4>
+                        <p><strong>Facebook:</strong> <span class="badge badge-event">QuakeCon 2025</span> (Jul 18, 31)</p>
+                        <p><strong>YouTube:</strong> DOOM DLC Video, ESO Meet the Character</p>
+                        <p><strong>Steam:</strong> QuakeCon 2025 Sale</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>August</h4>
+                        <p><strong>Facebook:</strong> IJ Nintendo Switch 2 (Aug 19), DLC Launch Trailer</p>
+                        <p><strong>YouTube:</strong> Same content as Facebook</p>
+                        <p><strong>Mailers:</strong> DLC Mailer (Aug 20)</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>September</h4>
+                        <p><strong>Facebook:</strong> <span class="badge badge-release">IJ DLC Release Sep 4</span>, Update 5, Physical Oblivion Ann (Sep 29)</p>
+                        <p><strong>YouTube:</strong> IJ DLC Release</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>October</h4>
+                        <p><strong>Facebook:</strong> DOOM Board Game KS (Oct 7), <span class="badge badge-event">Fallout 4 Anniversary Ed</span> (Oct 23), HBD Fallout 3 (Oct 28)</p>
+                        <p><strong>YouTube:</strong> Fallout 4 Reveal Trailer, Switch 2 Trailer, FO76 DLC Trailer</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>November</h4>
+                        <p><strong>Facebook:</strong> Game Awards Noms (Nov 17), Fallout 4 Clips, <span class="badge badge-sale">Black Friday Sale</span> (Nov 24)</p>
+                        <p><strong>YouTube:</strong> Fallout 4 Burning Springs, Fallout Day Broadcast</p>
+                        <p><strong>Steam:</strong> Fallout Day 2025, Black Friday Sale</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>December</h4>
+                        <p><strong>Game Awards:</strong> <span class="badge badge-event">DOOM: Dark Ages won Innovation in Accessibility</span> (Dec 11)</p>
+                        <p><strong>Starfield:</strong> No TGA announcements - notable absence, fans disappointed</p>
+                        <p><strong>Fallout 76:</strong> Playable Ghouls teased for March 2026</p>
+                        <p><strong>Steam:</strong> Winter Sale (Dec 19)</p>
+                    </div>
+                </div>
+
+                <div class="platform-section">
+                    <h3>Platform Consistency Notes</h3>
+                    <table>
+                        <tbody><tr>
+                            <th>Platform</th>
+                            <th>Posting Pattern</th>
+                            <th>Content Strategy</th>
+                        </tr>
+                        <tr>
+                            <td>Facebook</td>
+                            <td>Event-driven, major announcements</td>
+                            <td>Primary channel for reveals and launches</td>
+                        </tr>
+                        <tr>
+                            <td>Twitter/Instagram/TikTok</td>
+                            <td>Mirrors Facebook content</td>
+                            <td>Cross-platform consistency</td>
+                        </tr>
+                        <tr>
+                            <td>YouTube</td>
+                            <td>Trailer-focused</td>
+                            <td>Launch trailers, DLC trailers, event coverage</td>
+                        </tr>
+                        <tr>
+                            <td>Steam Publisher</td>
+                            <td>Sale events, major announcements</td>
+                            <td>Noted: Posted same XBOX Showcase 3x in May</td>
+                        </tr>
+                    </tbody></table>
+                </div>
+            </div>
+        </section>
+
+        <!-- FIRAXIS SECTION -->
+        <section class="competitor-section">
+            <div class="competitor-header firaxis-header">
+                <h2>Firaxis Games</h2>
+                <span>Sid Meier's Civilization VII</span>
+            </div>
+            <div class="competitor-content">
+                <div class="yearly-highlights">
+                    <h3>2025 Highlights</h3>
+                    <ul class="highlight-list">
+                        <li><span class="badge badge-release">RELEASE</span> Civilization VII - February 2025</li>
+                        <li><span class="badge badge-release">RELEASE</span> Nintendo Switch 2 version - April 2025</li>
+                        <li><span class="badge badge-release">RELEASE</span> Tides of Power DLC Collection - October/November 2025</li>
+                        <li><span class="badge badge-update">UPDATE</span> Update 1.3.0 - Shattered Seas map, 12 civ rework</li>
+                        <li><span class="badge badge-event">EVENT</span> Firaxis Feature Workshop announced - Community feedback initiative</li>
+                        <li><span class="badge badge-update">UPDATE</span> Free content: Edward Teach, Republic of Pirates, Tonga, Sayyida al Hurra, Iceland, Ottomans</li>
+                    </ul>
+                </div>
+
+                <h3>Monthly Activity Timeline</h3>
+                <div class="monthly-grid">
+                    <div class="month-card highlight">
+                        <h4>April</h4>
+                        <p><strong>Facebook:</strong> <span class="badge badge-release">Switch 2 Release Apr 2</span>, Developer Update (Apr 21-22), Influencer in Japan (Apr 28)</p>
+                        <p><strong>YouTube:</strong> Developer Update Video (Apr 21)</p>
+                        <p><strong>Steam:</strong> This Week in Civ (Fridays @ 12pm EST)</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>May</h4>
+                        <p><strong>Facebook:</strong> Posts slowing down, mostly screenshots</p>
+                        <p><strong>YouTube:</strong> Civ Developer Update (May 27)</p>
+                        <p><strong>Reddit:</strong> Civ of the Week, Leader of the Week</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>June</h4>
+                        <p><strong>Facebook:</strong> Dev talking head clips about leaders/civ lore</p>
+                        <p><strong>YouTube:</strong> Civ Developer Update (Jun 22)</p>
+                        <p><strong>Steam:</strong> Summer Sale (Jun 26)</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>July</h4>
+                        <p><strong>Facebook:</strong> This Month in Civ (Jul 1), Monthly Update Video</p>
+                        <p><strong>YouTube:</strong> Civ Tour, Monthly Update Video</p>
+                        <p><strong>Reddit:</strong> Civ of the Week, Leader of the Week</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>August</h4>
+                        <p><strong>Facebook:</strong> Settlers Edition (Aug 11), July Recap (Aug 14), Genghis Khan Highlight (Aug 25)</p>
+                        <p><strong>YouTube:</strong> Dev Video (Aug 18)</p>
+                        <p><strong>Mailers:</strong> CIV2 on Sale (Aug 19)</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>September</h4>
+                        <p><strong>Facebook:</strong> Leader First Look (Sep 23), Civ First Looks (Sep 24-25), Dev Update (Sep 29)</p>
+                        <p><strong>Steam:</strong> Dev Updates (Sep 24-25), Autumn Sale (Sep 29)</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>October</h4>
+                        <p><strong>Facebook:</strong> Leader First Look (Oct 3, 28), <span class="badge badge-update">Update 1.3.0</span> (Oct 27), Tides of Power Road Map</p>
+                        <p><strong>YouTube:</strong> Leader First Look (Oct 28), Pirate Civ Theme (Oct 29)</p>
+                        <p><strong>Steam:</strong> This Month in Civ (Oct 30), Dev Update</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>November</h4>
+                        <p><strong>Facebook:</strong> Nov Dev Update (Nov 3), <span class="badge badge-release">Tides of Power Nov 4</span>, Leader First Look</p>
+                        <p><strong>YouTube:</strong> Soundtrack Posts, Leader First Look, Dev Update</p>
+                        <p><strong>Steam:</strong> Steam Awards (Nov 26), This Month in Civ</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>December</h4>
+                        <p><strong>Free DLC:</strong> Tides of Power Collection - <span class="badge badge-event">Free claim until Jan 5, 2026</span></p>
+                        <p><strong>New Content:</strong> Sayyida al Hurra leader, Iceland &amp; Ottomans civs</p>
+                        <p><strong>Update 1.3.0:</strong> Shattered Seas map, 12 civ balance rework</p>
+                        <p><strong>Community:</strong> Firaxis Feature Workshop announced (Discord)</p>
+                        <p><strong>Civ-switching:</strong> Acknowledged player feedback, exploring options</p>
+                    </div>
+                </div>
+
+                <div class="platform-section">
+                    <h3>Platform Consistency Notes</h3>
+                    <table>
+                        <tbody><tr>
+                            <th>Platform</th>
+                            <th>Posting Pattern</th>
+                            <th>Content Strategy</th>
+                        </tr>
+                        <tr>
+                            <td>Facebook</td>
+                            <td>Monthly updates, leader/civ reveals</td>
+                            <td>Shifted from "This Week" to "This Month" format</td>
+                        </tr>
+                        <tr>
+                            <td>Twitter/Instagram/TikTok</td>
+                            <td>Mirrors Facebook content</td>
+                            <td>Cross-platform consistency</td>
+                        </tr>
+                        <tr>
+                            <td>YouTube</td>
+                            <td>Dev updates, First Look videos</td>
+                            <td>Leader reveals, soundtrack releases</td>
+                        </tr>
+                        <tr>
+                            <td>Reddit</td>
+                            <td>Weekly Help Threads (Mondays), themed content</td>
+                            <td>Civ/Leader of the Week series</td>
+                        </tr>
+                    </tbody></table>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOODED HORSE SECTION -->
+        <section class="competitor-section">
+            <div class="competitor-header hooded-header">
+                <h2>Hooded Horse</h2>
+                <span>Endless Legend 2 | Amplitude Studios</span>
+            </div>
+            <div class="competitor-content">
+                <div class="yearly-highlights">
+                    <h3>2025 Highlights</h3>
+                    <ul class="highlight-list">
+                        <li><span class="badge badge-release">RELEASE</span> Endless Legend 2 Early Access - September 22, 2025</li>
+                        <li><span class="badge badge-update">UPDATE</span> "The Gathering" Multiplayer Update - December 16, 2025</li>
+                        <li><span class="badge badge-event">EVENT</span> Amplitude went independent, announced EL2 at Amplified event</li>
+                        <li><span class="badge badge-event">EVENT</span> Heroes of Might and Magic - 1 million wishlists (October)</li>
+                        <li><span class="badge badge-release">RELEASE</span> Gilded Destiny announcement - June 2025</li>
+                        <li><span class="badge badge-event">EVENT</span> Added Battle Brothers &amp; Darkwood to portfolio - December</li>
+                        <li><span class="badge badge-event">EVENT</span> Publisher now has 50+ titles in catalog</li>
+                    </ul>
+                </div>
+
+                <h3>Monthly Activity Timeline</h3>
+                <div class="monthly-grid">
+                    <div class="month-card">
+                        <h4>April</h4>
+                        <p><strong>Facebook:</strong> EA Announcement (Apr 11), Dev Journal (Apr 17), Dev Stream (Apr 22, 25), Concept Art (Apr 23)</p>
+                        <p><strong>YouTube:</strong> Gameplay Trailer (Apr 10), Dev Stream (Apr 25)</p>
+                        <p><strong>Instagram:</strong> Wallpapers, Art Book Pre-Order</p>
+                        <p><strong>TikTok:</strong> Stream Clips, trendy content</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>May</h4>
+                        <p><strong>Facebook:</strong> Dev Journals #2 and #3, Faction Teaser/Highlight</p>
+                        <p><strong>YouTube:</strong> Faction Highlight Video (May 28)</p>
+                        <p><strong>Steam:</strong> Dev Journals (May 6, 20), Faction Highlight (May 28)</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>June</h4>
+                        <p><strong>Facebook:</strong> <span class="badge badge-event">Gilded Destiny Ann</span> (Jun 24-25), EL Faction Teaser (Jun 24), Reveal (Jun 26)</p>
+                        <p><strong>YouTube:</strong> Faction Highlight Video (Jun 26)</p>
+                        <p><strong>Steam:</strong> EL 2 EA Announcement (Jun 8), Faction Reveal</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>July</h4>
+                        <p><strong>Facebook:</strong> Steam activity screenshots for "He is Coming", DLC Release Times</p>
+                        <p><strong>YouTube:</strong> Faction Highlight Video</p>
+                        <p><strong>Steam:</strong> EL Delay Announcement, Dev Diary #4 &amp; #5</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>August</h4>
+                        <p><strong>Facebook:</strong> Minor Faction Teasers and Highlights, Demo (Aug 11)</p>
+                        <p><strong>YouTube:</strong> Minor Faction Highlights</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>September</h4>
+                        <p><strong>Facebook:</strong> Faction Teaser (Sep 9), Reveal (Sep 12), Demo (Sep 15), <span class="badge badge-release">EA Release Sep 22</span></p>
+                        <p><strong>YouTube:</strong> Minor Faction Highlights</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>October</h4>
+                        <p><strong>Facebook:</strong> <span class="badge badge-event">HoMM 1mil Wishlists</span> (Oct 15), Ice-Pick Lodge Pub Ann (Oct 28)</p>
+                        <p><strong>YouTube:</strong> HoMM Demo (Oct 13), Gilded Destiny Dev Diary (Oct 15)</p>
+                    </div>
+                    <div class="month-card">
+                        <h4>November</h4>
+                        <p><strong>Facebook:</strong> Whiskerwood EA (Nov 6), Menace Wishlists (Nov 24), Steam Awards Post</p>
+                        <p><strong>YouTube:</strong> No Endless Legend videos in 2 months (noted gap)</p>
+                        <p><strong>Steam:</strong> Narration Next Steps (Nov 6), Art Contest (Nov 17), State of the Game (Nov 19)</p>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>December</h4>
+                        <p><strong>"The Gathering" Update:</strong> <span class="badge badge-release">Dec 16</span> - Full multiplayer release (beta)</p>
+                        <p><strong>Key Features:</strong> 30% territory size increase, Diplomacy (Insults &amp; Compliments), Steam Deck improvements</p>
+                        <p><strong>Portfolio:</strong> Added Battle Brothers &amp; Darkwood</p>
+                        <p><strong>Sales:</strong> <span class="badge badge-sale">Winter Publisher Sale</span> (Dec 19), EL2 40% off</p>
+                        <p><strong>State of Game:</strong> Last major 2025 update, fresh start planned for 2026</p>
+                    </div>
+                </div>
+
+                <div class="platform-section">
+                    <h3>Platform Consistency Notes</h3>
+                    <table>
+                        <tbody><tr>
+                            <th>Platform</th>
+                            <th>Posting Pattern</th>
+                            <th>Content Strategy</th>
+                        </tr>
+                        <tr>
+                            <td>Facebook</td>
+                            <td>Dev journals, faction reveals</td>
+                            <td>Pre-launch hype building, community engagement</td>
+                        </tr>
+                        <tr>
+                            <td>Twitter</td>
+                            <td>Mirrors Facebook</td>
+                            <td>Multiple accounts: Hooded Horse, Endless Universe, Amplitude</td>
+                        </tr>
+                        <tr>
+                            <td>YouTube</td>
+                            <td>Faction highlight videos, dev streams</td>
+                            <td>Note: 2-month gap in EL content (Oct-Nov)</td>
+                        </tr>
+                        <tr>
+                            <td>TikTok</td>
+                            <td>Stream clips, trendy content</td>
+                            <td>Stopped posting in November (gap noted)</td>
+                        </tr>
+                    </tbody></table>
+                </div>
+            </div>
+        </section>
+
+        <!-- STARDOCK RECOMMENDATIONS SECTION -->
+        <section class="competitor-section">
+            <div class="competitor-header" style="background: linear-gradient(135deg, #e53e3e, #c53030);">
+                <h2>Stardock Social Media Recommendations</h2>
+                <span>Actionable Insights from Competitor Analysis</span>
+            </div>
+            <div class="competitor-content">
+                <div class="yearly-highlights">
+                    <h3>Key Opportunities Based on Competitor Strategies</h3>
+                    <ul class="highlight-list">
+                        <li><span class="badge badge-event">HIGH PRIORITY</span> Leverage Reddit more effectively with weekly community threads and help megathreads</li>
+                        <li><span class="badge badge-event">HIGH PRIORITY</span> Develop ModJam-style community events to boost engagement and UGC</li>
+                        <li><span class="badge badge-release">QUICK WIN</span> Use Steam publisher page more actively during sales and updates</li>
+                    </ul>
+                </div>
+
+                <h3>Platform-Specific Recommendations</h3>
+                <div class="monthly-grid">
+                    <div class="month-card highlight">
+                        <h4>Facebook & Twitter/X</h4>
+                        <p><strong>What Competitors Do Well:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Bethesda: Major event-driven announcements with same-day multi-platform pushes</li>
+                            <li>Firaxis: "First Look" videos for new content reveals</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Stardock Action Items:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Coordinate multi-platform pushes for major announcements</li>
+                            <li>Create "First Look" style content for new features/DLC</li>
+                        </ul>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>YouTube</h4>
+                        <p><strong>What Competitors Do Well:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Firaxis: "First Look" videos for new content, dev update compilations</li>
+                            <li>Hooded Horse: Faction highlight videos, dev streams</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Stardock Action Items:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Produce tutorial/guide content for complex games</li>
+                            <li>Consider livestreams for major updates and community Q&A</li>
+                        </ul>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>Reddit</h4>
+                        <p><strong>What Competitors Do Well:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Paradox: Weekly Help Threads (Wednesdays), feedback collection</li>
+                            <li>Firaxis: "Civ of the Week", "Leader of the Week" themed discussions</li>
+                            <li>Bethesda: Master threads for major releases, speculation megathreads</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Stardock Action Items:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Create weekly themed discussion posts (Strategy Sundays, Faction Fridays)</li>
+                            <li>Post official help/support threads to centralize community questions</li>
+                            <li>Engage more visibly with moderator/official accounts</li>
+                        </ul>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>Instagram & TikTok</h4>
+                        <p><strong>What Competitors Do Well:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Paradox: Screenshot Fridays from Reddit submissions</li>
+                            <li>Hooded Horse: Trendy TikTok content, stream clips</li>
+                            <li>All competitors: Mirror main channel content for consistency</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Stardock Action Items:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Feature community screenshots/maps regularly</li>
+                            <li>Create short-form clips from dev streams or gameplay</li>
+                            <li>Ensure visual content is optimized for each platform's format</li>
+                        </ul>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>Steam Publisher Page</h4>
+                        <p><strong>What Competitors Do Well:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Paradox: Update all banners for major releases, ModJam showcases</li>
+                            <li>Firaxis: "This Week/Month in Civ" posts, dev updates</li>
+                            <li>All: Active participation in seasonal sales with updated messaging</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Stardock Action Items:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Update Steam banners promptly for new releases/DLC</li>
+                            <li>Post dev updates and patch notes directly to Steam</li>
+                            <li>Create sale-specific content and bundles</li>
+                        </ul>
+                    </div>
+                    <div class="month-card highlight">
+                        <h4>Email Marketing</h4>
+                        <p><strong>What Competitors Do Well:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Paradox: Pre-order mailers, publisher sale announcements</li>
+                            <li>Bethesda: DLC mailers timed with launch</li>
+                            <li>Firaxis: Legacy title sales (CIV2 on sale mailer)</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Stardock Action Items:</strong></p>
+                        <ul style="margin-left: 15px; margin-top: 8px;">
+                            <li>Create email campaigns for upcoming releases with countdown</li>
+                            <li>Promote back-catalog during relevant sales</li>
+                            <li>Segment lists for franchise-specific communications</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="platform-section">
+                    <h3>Community Engagement Initiatives to Consider</h3>
+                    <table>
+                        <tr>
+                            <th>Initiative</th>
+                            <th>Competitor Example</th>
+                            <th>Stardock Application</th>
+                        </tr>
+                        <tr>
+                            <td><strong>ModJam / Modding Events</strong></td>
+                            <td>Paradox ModJam2025 - Multi-week showcase with community voting</td>
+                            <td>Host annual GalCiv or Sins modding competition with prizes and Steam visibility</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Community Feedback Program</strong></td>
+                            <td>Firaxis Feature Workshop - Discord-based feedback initiative</td>
+                            <td>Create official Discord feedback channel or forum section with dev engagement</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Content Creator Program</strong></td>
+                            <td>Bethesda Content Creator Program for Oblivion Remaster</td>
+                            <td>Formalize influencer/creator program with early access and assets</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Themed Content Series</strong></td>
+                            <td>Firaxis "Civ of the Week", "Leader of the Week"</td>
+                            <td>"Faction Spotlight" series, "Ship of the Week", empire showcases</td>
+                        </tr>
+
+                        <tr>
+                            <td><strong>Anniversary Celebrations</strong></td>
+                            <td>Bethesda Fallout Day, Fallout 4 Anniversary Edition</td>
+                            <td>Celebrate GalCiv/Sins anniversaries with sales, retrospectives, and community events</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="platform-section">
+                    <h3>Additional Content Ideas (Based on Competitor Patterns)</h3>
+                    <table>
+                        <tr>
+                            <th>Content Type</th>
+                            <th>Description</th>
+                            <th>Competitor Precedent</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Weekly Help Thread (Reddit)</strong></td>
+                            <td>Pinned community support thread for questions</td>
+                            <td>Firaxis posts help threads on Mondays, Paradox on Wednesdays</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Screenshot Features</strong></td>
+                            <td>Highlight community screenshots/creations</td>
+                            <td>Paradox Instagram Screenshot Fridays</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Strategy Tips / Gameplay Guides</strong></td>
+                            <td>Short-form tips for game mechanics</td>
+                            <td>Community engagement content across competitors</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="yearly-highlights" style="margin-top: 25px; border-left: 4px solid #e53e3e;">
+                    <h3>Lessons from Competitor Missteps</h3>
+                    <ul class="highlight-list">
+                        <li><span class="badge" style="background: #fed7d7; color: #c53030;">AVOID</span> Bethesda's Starfield silence - Only 2 patches all year led to fan disappointment. Maintain communication even when news is sparse.</li>
+                        <li><span class="badge" style="background: #fed7d7; color: #c53030;">AVOID</span> Hooded Horse's TikTok gap - Stopped posting in November, losing momentum. Consistency matters more than volume.</li>
+                        <li><span class="badge" style="background: #fed7d7; color: #c53030;">AVOID</span> Bethesda's repetitive Steam posts - Posted same XBOX Showcase 3x in May. Quality over quantity.</li>
+                        <li><span class="badge" style="background: #feebc8; color: #744210;">LEARN</span> Firaxis's slow transition from "This Week" to "This Month" when post-launch hype slowed - Adapt cadence to product lifecycle.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>2025 Competitor Analysis | Generated January 2026</p>
+            <p>Data sources: Steam, Social Media, Official Forums, Gaming News</p>
+        </footer>
+    </div>
+
+
+</body></html>
